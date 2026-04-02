@@ -88,7 +88,7 @@ export default function AppContent() {
                     </TouchableOpacity>
                     <TouchableOpacity onPress={() => navigate({ slug: 'anim' })}>
                         <Image style={AppContentStyle.bottomBarIcon}
-                            source={require('../../features/asset/calc.png')} />
+                            source={require('../../features/asset/rate.png')} />
                     </TouchableOpacity>
                     <TouchableOpacity onPress={() => navigate({ slug: 'swipe' })}>
                         <Image style={AppContentStyle.bottomBarIcon}

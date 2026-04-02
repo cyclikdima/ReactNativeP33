@@ -14,6 +14,10 @@ export default function Home() {
             <Image source={require('../../features/asset/rate.png')} style={HomeStyle.navImage} />
             <Text style={HomeStyle.navText}>курс валют НБУ</Text>
         </TouchableOpacity>
+        <TouchableOpacity style={HomeStyle.navItem} onPress={() => navigate({slug: 'anim' })}>
+            <Image source={require('../../features/asset/rate.png')} style={HomeStyle.navImage} />
+            <Text style={HomeStyle.navText}>анимация</Text>
+        </TouchableOpacity>
         <TouchableOpacity style={HomeStyle.navItem} onPress={() => navigate({slug: 'swipe' })}>
             <Image source={require('../../features/asset/swipe.png')} style={HomeStyle.navImage} />
             <Text style={HomeStyle.navText}>свайп</Text>
